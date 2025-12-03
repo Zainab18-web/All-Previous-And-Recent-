@@ -54,7 +54,15 @@
 <div class="section">
     <h1>Explore The World</h1>
     <div>
-    <video width="500" autoplay loop muted preload="auto">
+    <video  id="vid"
+           muted
+           autoplay
+           playsinline
+           webkit-playsinline
+           loop
+           preload="metadata"
+           poster="./Screenshot 2025-12-03 162408.png"
+           width="500">
         <source src="./videos/7009802-sd_426_240_25fps.mp4" type="video/mp4">
     </video>
 </div>
@@ -119,7 +127,15 @@
         Just replace the video file name below with your downloaded video.
     </p>
 <div>
-    <video width="500" autoplay loop muted preload="auto">
+    <video  id="vid"
+           muted
+           autoplay
+           playsinline
+           webkit-playsinline
+           loop
+           preload="metadata"
+           poster="./Screenshot 2025-12-03 162408.png"
+           width="500">
         <source src="./videos/small-vecteezy_cityscape-view-of-nguyen-hue-walking-street-ho-chi-minh_40223523_small.mp4" type="video/mp4">
     </video>
 </div>
@@ -132,10 +148,10 @@
 
     <form>
         Full Name:<br>
-        <input type="text" name="fullname"><br><br>
+        <input type="text" name="fullname" required><br><br>
 
         Email:<br>
-        <input type="email" name="email"><br><br>
+        <input type="email" name="email" required><br><br>
 
         Your Message:<br>
         <textarea rows="5"></textarea><br><br>
